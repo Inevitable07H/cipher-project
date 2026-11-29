@@ -1,0 +1,5 @@
+.env
+cipher_reports/
+__pycache__/
+.pytest_cache/
+*_cipher_fixed/
